@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data (Never push large datasets to git)
+data/
+*.zip
+records100_temp/
+ecg_data/
+
+# Environments
+.env
+venv/
+env/
